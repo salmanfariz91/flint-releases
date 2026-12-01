@@ -1112,6 +1112,16 @@ footer {
   color: var(--muted);
 }
 
+.clip-get p a {
+  color: var(--strong);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.clip-get p a:hover {
+  border-color: #ffffff;
+}
+
 .step b {
   color: var(--text);
   font-weight: 600;
